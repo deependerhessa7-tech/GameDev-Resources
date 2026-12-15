@@ -1,0 +1,16 @@
+{
+  "name": "gamedev-resources",
+  "version": "1.0.0",
+  "description": "A curated list of game development resources.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "marked": "^18.4.2"
+  }
+}
